@@ -1,4 +1,4 @@
-const CACHE_NAME = 'opracowania-akordowe-v1';
+const CACHE_NAME = 'opracowania-akordowe-v1-contact-receipt-v1';
 const APP_SHELL = [
   './',
   './manifest-akordy.webmanifest',
